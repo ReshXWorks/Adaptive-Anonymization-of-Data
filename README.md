@@ -69,6 +69,9 @@ The user can download the processed file through the web interface.
 - Pandas
 - Werkzeug
 
+## Demo
+https://github.com/user-attachments/assets/aa9be82b-2d02-4740-8254-32d640e41895
+
 ## Limitations and Learning Notes
 This project was developed as an introductory exploration of context-aware data anonymization and privacy controls. The current implementation uses predefined privacy rules and basic transformation techniques. It does not yet implement formal privacy guarantees such as k-anonymity or differential privacy.
 Other limitations include randomized pseudonyms that are not guaranteed to be unique, a fixed SQLite database schema, limited CSV validation, and the absence of authentication and role-based access control
